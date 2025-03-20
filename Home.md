@@ -2,6 +2,14 @@
 
 # Knowledge
 
+- [Sprite를 활용한 svg 파일 관리하기](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/tododong/wiki/Sprite%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-svg-%ED%8C%8C%EC%9D%BC-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
+
+- [Next.js image 도메인 허용](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/tododong/wiki/Next.js-image-%EB%8F%84%EB%A9%94%EC%9D%B8-%ED%97%88%EC%9A%A9)
+
+- [IntersectionObserver API](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/tododong/wiki/IntersectionObserver-API)
+
+- [Route Handler에서 params 사용하기](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/tododong/wiki/Route-Handler%EC%97%90%EC%84%9C-params-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
+
 # Trouble Shooting
 
 - [경기 데이터 제공 API들의 데이터 형식 표준화](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/tododong/wiki/%EA%B2%BD%EA%B8%B0-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%9C%EA%B3%B5-API%EB%93%A4%EC%9D%98-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%98%95%EC%8B%9D-%ED%91%9C%EC%A4%80%ED%99%94)
