@@ -1,0 +1,7 @@
+토도동 프로젝트를 진행하면서 알게 된 새로운 지식이나 기술을 공유하고 트러블 슈팅 과정을 기록
+
+# Knowledge
+
+# Trouble Shooting
+
+[경기 데이터 제공 API들의 데이터 형식 표준화](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/tododong/wiki/%EA%B2%BD%EA%B8%B0-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%9C%EA%B3%B5-API%EB%93%A4%EC%9D%98-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%98%95%EC%8B%9D-%ED%91%9C%EC%A4%80%ED%99%94)
