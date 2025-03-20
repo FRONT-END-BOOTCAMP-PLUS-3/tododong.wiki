@@ -2,7 +2,7 @@
 
 경기 상세 페이지에서 스케줄 페이지로 이동하면 날짜 선택 Swiper의 간격이 달라짐
 
-<img width="1440" alt="44" src="https://github.com/user-attachments/assets/4033d26d-94d0-4a59-a767-c0900172ea1f" />
+<img width="1440" alt="44" src="https://github.com/user-attachments/assets/4033d26d-94d0-4a59-a767-c0900172ea1f" /> <br />
 
 "아래 스크린샷처럼 Swiper의 간격이 달라지는 문제"
 <img width="1440" alt="55" src="https://github.com/user-attachments/assets/cb0971b0-7cb6-497b-aae4-be2345564e87" /> <br />
@@ -39,6 +39,8 @@
 - 기존 스타일 코드 수정
     
     `Example.module.scss`
+
+    `!important` 제거
     ``` scss
     .swiperSlide {
        // width: 182px !important;
