@@ -9,3 +9,7 @@
 [Socket 서버와 Web 서버 분리](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/tododong/wiki/Socket-%EC%84%9C%EB%B2%84%EC%99%80-Web-%EC%84%9C%EB%B2%84-%EB%B6%84%EB%A6%AC)
 
 [날짜별 경기 수 데이터 응답 속도 개선](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/tododong/wiki/%EB%82%A0%EC%A7%9C%EB%B3%84-%EA%B2%BD%EA%B8%B0-%EC%88%98-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%9D%91%EB%8B%B5-%EC%86%8D%EB%8F%84-%EA%B0%9C%EC%84%A0)
+
+[Next.js에서 Swiper에 style 적용 문제](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/tododong/wiki/Next.js%EC%97%90%EC%84%9C-Swiper%EC%97%90-style-%EC%A0%81%EC%9A%A9-%EB%AC%B8%EC%A0%9C)
+
+
