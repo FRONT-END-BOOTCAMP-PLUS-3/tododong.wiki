@@ -12,4 +12,4 @@
 
 [Next.js에서 Swiper에 style 적용 문제](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/tododong/wiki/Next.js%EC%97%90%EC%84%9C-Swiper%EC%97%90-style-%EC%A0%81%EC%9A%A9-%EB%AC%B8%EC%A0%9C)
 
-
+[채팅에 한글 입력 후 Enter 키 입력 시 두 번 보내지는 현상](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/tododong/wiki/%EC%B1%84%ED%8C%85%EC%97%90-%ED%95%9C%EA%B8%80-%EC%9E%85%EB%A0%A5-%ED%9B%84-Enter-%ED%82%A4-%EC%9E%85%EB%A0%A5-%EC%8B%9C-%EB%91%90-%EB%B2%88-%EB%B3%B4%EB%82%B4%EC%A7%80%EB%8A%94-%ED%98%84%EC%83%81)
