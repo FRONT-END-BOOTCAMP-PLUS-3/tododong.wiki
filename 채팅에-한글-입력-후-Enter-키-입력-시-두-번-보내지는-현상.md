@@ -90,4 +90,6 @@ MacOS | 한글 입력 → keydown(Enter) → compositionend → keydown(Enter)
 
 또 다른 방법은 `onKeyUp` 이벤트를 사용하는 것. `onKeyUp` 이벤트는 `isComposing` 속성이 `false`로 계산되기 때문에 조합이 완료된 것으로 간주.
 
-아래 참조한 블로그에 상세히 잘 설명되어 있습니다. 😁 [https://velog.io/@darr/React-onKeyDown-한글-입력-시-두번-실행되는-문제](https://velog.io/@darr/React-onKeyDown-%ED%95%9C%EA%B8%80-%EC%9E%85%EB%A0%A5-%EC%8B%9C-%EB%91%90%EB%B2%88-%EC%8B%A4%ED%96%89%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)
+아래 참조한 블로그에 상세히 잘 설명되어 있습니다. 😁 
+
+[https://velog.io/@darr/React-onKeyDown-한글-입력-시-두번-실행되는-문제](https://velog.io/@darr/React-onKeyDown-%ED%95%9C%EA%B8%80-%EC%9E%85%EB%A0%A5-%EC%8B%9C-%EB%91%90%EB%B2%88-%EC%8B%A4%ED%96%89%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)
